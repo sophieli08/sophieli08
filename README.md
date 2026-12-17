@@ -12,7 +12,7 @@ freshman studying cs + design @ upenn
 
 - [dormant](https://www.sophieli.dev/project/dormant) / a more social way to study on campus, in beta with 70+ users (a penn spark blue project)
 - [piano ♪](https://www.sophieli.dev/piano) / upload sheet music and teach yourself to play it!
-- [the signal society](https://www.sophieli.dev/project/the-signal-society) / web design and front-end development for upenn's student-run creative collective
+- [the signal society](https://www.sophieli.dev/project/the-signal-society) / web design and front-end for upenn's student-run creative collective
 
 ### made with
 
