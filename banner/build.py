@@ -23,17 +23,11 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H}" role="i
 }}
 </style>
 <defs>
-<clipPath id="card"><rect width="1000" height="{H}" rx="20"/></clipPath>
-<filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3"/><feColorMatrix values="0 4 0 0 -1.5 0 4 0 0 -1.5 0 4 0 0 -1.5 0 0 0 0 1"/></filter>
 <filter id="pen-soft" x="-5%" y="-10%" width="110%" height="120%"><feGaussianBlur stdDeviation="5"/></filter>
 {strokes}
 <image id="name" href="data:image/png;base64,{b64("name.png")}" width="746" height="240"/>
 </defs>
-<g clip-path="url(#card)">
-<rect width="1000" height="{H}" fill="#fff"/>
 <g transform="translate(32 24) scale(.37)"><g mask="url(#pen)"><use href="#name"/></g><use href="#name" class="settle" style="animation-delay:1.81s"/></g>
-<rect width="1000" height="{H}" filter="url(#grain)" opacity=".036"/>
-</g>
 </svg>
 '''
 (here.parent / "banner.svg").write_text(svg)
