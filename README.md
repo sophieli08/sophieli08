@@ -1,6 +1,6 @@
 <a href="https://www.sophieli.dev"><img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/banner.svg" alt="sophie li, handwritten. visit sophieli.dev" width="100%"></a>
 
-i'm a freshman at penn studying cs and design ✦
+freshman at penn studying cs and design ✦
 
 ### things i've made
 
