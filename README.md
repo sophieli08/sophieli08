@@ -15,10 +15,10 @@ freshman at penn studying cs and design ✦
   <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/tools-light.svg" alt="figma / typescript / react / next.js / supabase / cloudflare / vercel" height="42">
 </picture>
 
-### talk to me about
+### talk to me about:
 
 stargazing <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/stargazing.svg" alt="" height="16"> / sunsets <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/sunsets.svg" alt="" height="16"> / [beli](https://beliapp.co/app/sophielii) <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/beli.svg" alt="" height="16"> / calligraphy <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/calligraphy.svg" alt="" height="16"> / all things creative ᝰ
 
-### find me
+### find me!
 
 [sophieli.dev](https://www.sophieli.dev) / [linkedin](https://www.linkedin.com/in/sophie-lii/) / [x](https://x.com/sophliii)
