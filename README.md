@@ -4,9 +4,9 @@ freshman at penn studying cs and design ✦
 
 ### things i've made
 
-- [dormant](https://www.sophieli.dev/project/dormant) / a more social way to study on campus, in beta with 70+ users
-- [piano](https://www.sophieli.dev/piano) / upload sheet music and teach yourself to play it
-- [the signal society](https://www.sophieli.dev/project/the-signal-society) / web design and front-end development, with dhruv gupta
+- [dormant](https://www.sophieli.dev/project/dormant) / a more social way to study on campus, in beta with 70+ users (a penn spark blue project)
+- [piano ♪](https://www.sophieli.dev/piano) / upload sheet music and teach yourself to play it!
+- [the signal society](https://www.sophieli.dev/project/the-signal-society) / web design and front-end development for upenn's student-run creative collective
 
 ### made with
 
