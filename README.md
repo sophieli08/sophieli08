@@ -11,8 +11,8 @@ i'm a freshman at penn studying cs and design ✦
 ### made with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma,ts,react,nextjs,supabase,cloudflare,vercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=figma,ts,react,nextjs,supabase,cloudflare,vercel&theme=light" alt="figma / typescript / react / next.js / supabase / cloudflare / vercel" height="42">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/tools-dark.svg">
+  <img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/icons/tools-light.svg" alt="figma / typescript / react / next.js / supabase / cloudflare / vercel" height="42">
 </picture>
 
 ### talk to me about
