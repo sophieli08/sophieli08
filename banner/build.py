@@ -7,7 +7,7 @@ here = Path(__file__).parent
 b64 = lambda f: base64.b64encode((here / f).read_bytes()).decode()
 strokes = (here / "strokes.svgfrag").read_text()
 
-H = 250
+H = 136
 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H}" role="img" aria-label="sophie li, handwritten">
 <style>
@@ -31,7 +31,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H}" role="i
 </defs>
 <g clip-path="url(#card)">
 <rect width="1000" height="{H}" fill="#fff"/>
-<g transform="translate(216 34) scale(.76)"><g mask="url(#pen)"><use href="#name"/></g><use href="#name" class="settle" style="animation-delay:1.81s"/></g>
+<g transform="translate(32 24) scale(.37)"><g mask="url(#pen)"><use href="#name"/></g><use href="#name" class="settle" style="animation-delay:1.81s"/></g>
 <rect width="1000" height="{H}" filter="url(#grain)" opacity=".036"/>
 </g>
 </svg>
