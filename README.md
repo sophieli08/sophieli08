@@ -1,12 +1,12 @@
 <a href="https://www.sophieli.dev"><img src="https://raw.githubusercontent.com/sophieli08/sophieli08/main/banner.svg" alt="sophie li, handwritten. visit sophieli.dev" width="100%"></a>
 
-freshman studying cs + design @ upenn 
+freshman studying cs + design @ upenn ✦
 
 ### about me
 - software developer + executive board @ [hack4impact upenn](https://upenn.hack4impact.org/) / building software for nonprofits
 - blue developer + marketing chair @ [penn spark](https://pennspark.org/) / penn's premier tech + design community
 - prev: co-founder + outreach captain @ [ftc #23928: double quarter pounders](https://ftc-events.firstinspires.org/team/23928) / my robotics team named after the mcdonalds burger!
-- interested in product + design engineering ✦
+- interested in product + design engineering
 
 ### things i've made
 
